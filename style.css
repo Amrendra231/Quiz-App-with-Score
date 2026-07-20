@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quiz-container {
+    width: 90%;
+    max-width: 500px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 25px;
+    color: #333;
+}
+
+#question {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+/* Options container */
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+
+/* Each option button */
+.option-btn {
+
+    width: 100%;
+    padding: 12px;
+
+    background: white;
+    color: #333;
+
+    border: 2px solid #667eea;
+    border-radius: 8px;
+
+    font-size: 16px;
+    cursor: pointer;
+
+    text-align: left;
+
+    transition: 0.3s;
+}
+
+
+.option-btn:hover {
+    background: #667eea;
+    color: white;
+}
+
+
+.selected {
+    background: #667eea;
+    color: white;
+}
+
+
+/* Next and Restart button */
+
+#nextBtn,
+#restartBtn {
+
+    padding: 12px 30px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #764ba2;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+}
+
+
+#nextBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* Result hide */
+
+.hidden {
+    display: none;
+}
