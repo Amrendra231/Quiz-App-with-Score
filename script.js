@@ -114,6 +114,23 @@ nextBtn.addEventListener("click", function(){
     }
 
 });
+let message = "";
+
+if (score === 5) {
+    message = "🏆 Perfect!";
+} 
+else if (score >= 4) {
+    message = "🎉 Excellent!";
+}
+else if (score >= 3) {
+    message = "👍 Good Job!";
+}
+else if (score >= 2) {
+    message = "🙂 Keep Learning!";
+}
+else {
+    message = "💪 Keep Practicing!";
+}
 
 
 // Show Result
@@ -123,9 +140,9 @@ function showResult(){
 
     resultBox.classList.remove("hidden");
 
-
-    scoreText.innerText = 
-    `Your Score: ${score} / ${questions.length}`;
+    scoreText.innerHTML = `
+    <h2>${message}</h2>
+     <p>Your Score: ${score} / ${questions.length}</p>`;
 
 }
 
